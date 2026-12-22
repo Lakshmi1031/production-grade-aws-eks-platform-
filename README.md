@@ -6,6 +6,13 @@ This project demonstrates the design and implementation of a production-style th
 
 The infrastructure is provisioned using Terraform, applications are containerized using Docker and deployed on Amazon EKS using Helm charts. GitHub Actions automates the CI/CD workflow with AWS OIDC authentication, while Argo CD manages GitOps-based application synchronization.
 
+## AWS Architecture Diagram
+
+The following diagram illustrates the overall AWS infrastructure,
+CI/CD automation and GitOps deployment workflow.
+
+![AWS EKS Architecture](docs/architecture/aws-eks-architecture.png)
+
 ## Architecture & Technology Stack
 
 | Component | Technologies |
